@@ -1,0 +1,119 @@
+ion-toolbar {
+  --background: #f8f9fc;
+  --color: #1a1a1a;
+  padding-top: 10px;
+  
+  ion-title {
+    font-weight: 800;
+    font-size: 20px;
+  }
+}
+
+.back-btn {
+  --color: var(--ion-color-primary);
+  font-size: 24px;
+}
+
+.report-content {
+  --background: linear-gradient(to bottom, #f8f9fc 0%, #ffffff 100%);
+}
+
+.main-container {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+// Grid de mini tarjetas
+.summary-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+.summary-item {
+  padding: 18px;
+  border-radius: 20px;
+  background: #ffffff;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.04);
+  border: 1px solid rgba(0,0,0,0.05);
+
+  p {
+    margin: 0;
+    font-size: 13px;
+    font-weight: 600;
+    color: #888;
+    text-transform: uppercase;
+  }
+
+  h3 {
+    margin: 8px 0 0 0;
+    font-size: 18px;
+    font-weight: 800;
+    color: #2c2c2c;
+  }
+}
+
+// Tarjeta de saldo
+.balance-card {
+  margin: 0;
+  border-radius: 24px;
+  background: #ffffff;
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.06);
+  text-align: center;
+  border: 1px solid rgba(0,0,0,0.03);
+
+  ion-label {
+    font-size: 14px;
+    font-weight: 700;
+    color: #666;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+  }
+
+  h1 {
+    font-size: 36px;
+    font-weight: 900;
+    margin: 10px 0 0 0;
+    letter-spacing: -1px;
+  }
+}
+
+// Contenedor del Gráfico
+.chart-section {
+  background: #ffffff;
+  border-radius: 28px;
+  padding: 24px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+  border: 1px solid rgba(0,0,0,0.02);
+  min-height: 350px;
+
+  .chart-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+    
+    ion-icon { font-size: 22px; }
+    span {
+      font-size: 16px;
+      font-weight: 800;
+      color: #333;
+    }
+  }
+}
+
+.chart-container {
+  position: relative;
+  height: 250px;
+  width: 100%;
+}
+
+.no-data {
+  text-align: center;
+  padding: 40px 0;
+  color: #aaa;
+  
+  ion-icon { font-size: 48px; margin-bottom: 10px; }
+  p { font-size: 14px; font-weight: 500; }
+}

@@ -1,0 +1,50 @@
+// Identidad visual de la App Financiera
+:root {
+  /** Primary - Verde Principal **/
+  --ion-color-primary: #4CAF50;
+  --ion-color-primary-rgb: 76, 175, 80;
+  --ion-color-primary-contrast: #ffffff;
+  --ion-color-primary-contrast-rgb: 255, 255, 255;
+  --ion-color-primary-shade: #439a46;
+  --ion-color-primary-tint: #5ebf62;
+
+  /** Secondary - Azul Suave **/
+  --ion-color-secondary: #2196F3;
+  --ion-color-secondary-rgb: 33, 150, 243;
+  --ion-color-secondary-contrast: #ffffff;
+  --ion-color-secondary-contrast-rgb: 255, 255, 255;
+  --ion-color-secondary-shade: #1d84d6;
+  --ion-color-secondary-tint: #37a1f4;
+
+  /** Danger - Rojo Gastos **/
+  --ion-color-danger: #ef4444;
+  --ion-color-danger-rgb: 239, 68, 68;
+  --ion-color-danger-contrast: #ffffff;
+  --ion-color-danger-contrast-rgb: 255, 255, 255;
+  --ion-color-danger-shade: #d23c3c;
+  --ion-color-danger-tint: #f15757;
+
+  /** Fondos y Superficies **/
+  --ion-background-color: #ffffff;
+  --ion-text-color: #1a1a1a;
+  --card-background: #f8fafc;
+  --input-background: #f1f5f9;
+}
+
+/* Ajustes automáticos para Modo Oscuro */
+@media (prefers-color-scheme: dark) {
+  body {
+    --ion-background-color: #0f172a;
+    --ion-background-color-rgb: 15, 23, 42;
+
+    --ion-text-color: #f8fafc;
+    --ion-text-color-rgb: 248, 250, 252;
+
+    --card-background: #1e293b;
+    --input-background: #334155;
+
+    --ion-color-step-50: #1e293b;
+    --ion-color-step-100: #2a384e;
+    --ion-toolbar-background: #0f172a;
+  }
+}

@@ -1,0 +1,52 @@
+<ion-header class="ion-no-border">
+  <ion-toolbar>
+    <ion-buttons slot="start">
+      <ion-button (click)="regresar()" class="back-btn">
+        <ion-icon name="arrow-back-outline"></ion-icon>
+      </ion-button>
+    </ion-buttons>
+    <ion-title>Análisis de Gastos</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding report-content">
+  <div class="main-container">
+    
+    <div class="summary-grid">
+      <div class="summary-item card-ingresos">
+        <p>Ingresos</p>
+        <h3>${{ totalIngresos | number:'1.2-2' }}</h3>
+      </div>
+      <div class="summary-item card-gastos">
+        <p>Gastos</p>
+        <h3>${{ totalGastos | number:'1.2-2' }}</h3>
+      </div>
+    </div>
+
+    <ion-card class="balance-card">
+      <ion-card-content>
+        <ion-label>Saldo Restante</ion-label>
+        <h1 [style.color]="saldoRestante >= 0 ? '#2dd36f' : '#eb445a'">
+          ${{ saldoRestante | number:'1.2-2' }}
+        </h1>
+      </ion-card-content>
+    </ion-card>
+
+    <div class="chart-section">
+      <div class="chart-header">
+        <ion-icon name="pie-chart-outline" color="primary"></ion-icon>
+        <span>Distribución por Categoría</span>
+      </div>
+      
+      <div class="chart-container">
+        <canvas #pieChart></canvas>
+      </div>
+
+      <div *ngIf="totalGastos === 0" class="no-data">
+        <ion-icon name="trending-down-outline"></ion-icon>
+        <p>No hay gastos registrados para analizar.</p>
+      </div>
+    </div>
+
+  </div>
+</ion-content>

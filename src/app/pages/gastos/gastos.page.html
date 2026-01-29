@@ -1,0 +1,88 @@
+<ion-header class="ion-no-border">
+  <ion-toolbar>
+    <ion-buttons slot="start">
+      <ion-button (click)="irAHome()">
+        <ion-icon slot="icon-only" name="arrow-back-outline" color="dark"></ion-icon>
+      </ion-button>
+    </ion-buttons>
+    <ion-title>Registrar Gasto</ion-title>
+    <ion-buttons slot="end">
+      <ion-button>
+        <ion-icon slot="icon-only" name="person-circle-outline" color="dark"></ion-icon>
+      </ion-button>
+    </ion-buttons>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true" class="gastos-content">
+  <div class="main-container">
+    
+    <div class="amount-header">
+      <p>¿Cuánto gastaste?</p>
+      <div class="input-wrapper">
+        <span class="currency-symbol">$</span>
+        <ion-input 
+          type="number" 
+          placeholder="0.00" 
+          [(ngModel)]="monto" 
+          class="large-input">
+        </ion-input>
+      </div>
+    </div>
+
+    <div class="form-card">
+      <div class="input-group">
+        <div class="label-with-icon">
+          <ion-icon name="pricetag-outline"></ion-icon>
+          <ion-label>Categoría</ion-label>
+        </div>
+        <div class="modern-select">
+          <ion-select placeholder="Selecciona..." interface="action-sheet" [(ngModel)]="categoria">
+            <ion-select-option value="Comida">Comida</ion-select-option>
+            <ion-select-option value="Transporte">Transporte</ion-select-option>
+            <ion-select-option value="Ocio">Ocio</ion-select-option>
+            <ion-select-option value="Servicios">Servicios</ion-select-option>
+            <ion-select-option value="Otros">Otros</ion-select-option>
+          </ion-select>
+        </div>
+      </div>
+
+      <div class="input-group">
+        <div class="label-with-icon">
+          <ion-icon name="calendar-outline"></ion-icon>
+          <ion-label>Fecha del gasto</ion-label>
+        </div>
+        <div class="calendar-fixed-container">
+          <ion-datetime 
+            presentation="date" 
+            [(ngModel)]="fecha" 
+            locale="es-ES"
+            [min]="minDate"
+            [max]="maxDate">
+          </ion-datetime>
+        </div>
+      </div>
+    </div>
+
+    <ion-button expand="block" class="btn-primary-big" (click)="guardarGasto()">
+      Guardar Movimiento
+    </ion-button>
+  </div>
+</ion-content>
+
+<ion-footer>
+  <ion-tab-bar slot="bottom">
+    <ion-tab-button (click)="irAReportes()">
+      <ion-icon name="document-text-outline"></ion-icon>
+      <ion-label>Reportes</ion-label>
+    </ion-tab-button>
+    <ion-tab-button selected="true" (click)="irAHome()">
+      <ion-icon name="home"></ion-icon>
+      <ion-label>Home</ion-label>
+    </ion-tab-button>
+    <ion-tab-button (click)="irAConfig()">
+      <ion-icon name="settings-outline"></ion-icon>
+      <ion-label>Config.</ion-label>
+    </ion-tab-button>
+  </ion-tab-bar>
+</ion-footer>

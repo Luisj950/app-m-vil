@@ -1,0 +1,98 @@
+.gastos-content {
+  --background: #f8fafc;
+}
+
+.amount-header {
+  background: #ffffff;
+  padding: 30px 20px;
+  text-align: center;
+  border-bottom: 1px solid #f1f5f9;
+  
+  p { color: #64748b; font-weight: 700; font-size: 15px; margin-bottom: 10px; }
+  
+  .input-wrapper {
+    display: flex; align-items: center; justify-content: center;
+    .currency-symbol { font-size: 32px; font-weight: 800; color: #ef4444; margin-right: 8px; }
+    
+    .large-input {
+      --color: #1e293b;
+      font-size: 48px;
+      font-weight: 900;
+      max-width: 220px;
+      
+      // SOLUCIÓN: Placeholder visible
+      --placeholder-color: #94a3b8; 
+      --placeholder-opacity: 1; 
+    }
+  }
+}
+
+.main-container {
+  padding: 20px 20px 100px;
+}
+
+.form-card {
+  background: #ffffff;
+  border-radius: 24px;
+  padding: 20px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.04);
+  margin-bottom: 25px;
+}
+
+.input-group {
+  margin-bottom: 20px;
+  .label-with-icon {
+    display: flex; align-items: center; margin-bottom: 12px;
+    ion-icon { color: #4CAF50; font-size: 20px; margin-right: 8px; }
+    ion-label { font-weight: 700; color: #334155; font-size: 14px; }
+  }
+}
+
+.modern-select {
+  background: #1e1e1f;
+  border-radius: 14px;
+  padding: 5px 15px;
+  ion-select { --color: #1e293b; font-weight: 600; width: 100%; }
+}
+
+/* FIX: CALENDARIO ESTABLE Y LEGIBLE */
+.calendar-fixed-container {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 20px;
+  overflow: hidden;
+  min-height: 350px; // Evita que colapse o salte
+
+  ion-datetime {
+    --background: #ffffff;
+    --color: #1e293b; // Números en negro intenso
+    --ion-color-primary: #ef4444;
+    
+    height: 100%;
+    width: 100%;
+    
+    // Forzar visibilidad de textos internos
+    font-weight: 600;
+
+    &::part(calendar-day) {
+      color: #1e293b;
+    }
+
+    &::part(month-year-button) {
+      color: #ef4444;
+      font-weight: 800;
+    }
+  }
+}
+
+.btn-primary-big {
+  --background: #ef4444;
+  --color: #ffffff;
+  --border-radius: 16px;
+  height: 60px;
+  font-weight: 800;
+  font-size: 18px;
+  box-shadow: 0 8px 16px rgba(239, 68, 68, 0.2);
+}
+
+ion-title { font-weight: 800; color: #1e293b; }

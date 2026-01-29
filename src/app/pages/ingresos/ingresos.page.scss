@@ -1,0 +1,66 @@
+.main-container {
+  padding: 20px 20px 100px;
+  background: #f8fafc;
+  min-height: 100%;
+}
+
+.info-intro {
+  text-align: center;
+  margin-bottom: 30px;
+  .icon-circle {
+    width: 70px; height: 70px; background: #e8f5e9; border-radius: 50%;
+    display: flex; justify-content: center; align-items: center;
+    margin: 0 auto 15px; ion-icon { font-size: 35px; color: #4CAF50; }
+  }
+  h2 { font-weight: 800; color: #1e293b; margin: 0; }
+  p { color: #64748b; font-size: 14px; line-height: 1.5; margin-top: 8px; }
+}
+
+.setup-card {
+  background: #ffffff;
+  border-radius: 28px;
+  padding: 25px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.03);
+  margin-bottom: 30px;
+  border: 1px solid #f1f5f9;
+}
+
+.card-section {
+  margin-bottom: 25px;
+  &.highlight {
+    padding-top: 15px; border-top: 1px dashed #e2e8f0;
+  }
+  
+  .label-row {
+    display: flex; align-items: center; margin-bottom: 12px;
+    ion-icon { font-size: 18px; margin-right: 8px; }
+    ion-label { font-weight: 700; color: #334155; font-size: 14px; }
+  }
+}
+
+.input-modern {
+  background: #f1f5f9;
+  border-radius: 16px;
+  padding: 8px 18px;
+  display: flex; align-items: center;
+  
+  .prefix { font-weight: 800; color: #1e293b; margin-right: 10px; font-size: 18px; }
+  ion-input { 
+    --color: #1e293b; 
+    font-weight: 700; 
+    font-size: 18px; 
+    --placeholder-color: #94a3b8;
+  }
+}
+
+.btn-save {
+  --background: #4CAF50;
+  --color: #ffffff;
+  --border-radius: 18px;
+  height: 60px;
+  font-weight: 800;
+  font-size: 17px;
+  box-shadow: 0 8px 16px rgba(76, 175, 80, 0.25);
+}
+
+ion-title { font-weight: 800; color: #1e293b; }

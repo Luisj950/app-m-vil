@@ -1,0 +1,101 @@
+.register-content {
+  --background: #ffffff;
+}
+
+.main-container {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  min-height: 100%;
+}
+
+.header-section {
+  text-align: center;
+  margin-top: 40px;
+  margin-bottom: 30px;
+
+  .page-title {
+    font-size: 2rem;
+    font-weight: 800;
+    color: var(--ion-color-primary);
+    margin-bottom: 8px;
+  }
+  .subtitle {
+    color: #666;
+    font-size: 0.95rem;
+  }
+}
+
+.form-container {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.input-group {
+  .custom-label {
+    font-size: 0.85rem;
+    font-weight: 600;
+    margin-bottom: 8px;
+    display: block;
+    color: #444;
+  }
+
+  /* CORRECCIÓN PARA TEXTO INVISIBLE */
+  .custom-input {
+    --background: #f5f5f5;
+    --border-radius: 12px;
+    --padding-start: 12px;
+    --color: #333333 !important; // Color del texto al escribir
+    --placeholder-color: #999999;
+    border: 1px solid #e0e0e0;
+    color: #333333 !important; // Refuerzo para el texto
+
+    ion-input {
+      --color: #333333 !important; // Asegura el color en el componente
+    }
+  }
+}
+
+.actions-container {
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+
+  ion-button {
+    --border-radius: 12px;
+    --box-shadow: none;
+    height: 52px;
+    margin: 0;
+  }
+}
+
+.divider {
+  display: flex;
+  align-items: center;
+  text-align: center;
+  color: #aaa;
+  font-size: 0.8rem;
+  margin: 8px 0;
+
+  &::before, &::after {
+    content: '';
+    flex: 1;
+    border-bottom: 1px solid #eee;
+  }
+  span { padding: 0 10px; }
+}
+
+.footer-link {
+  text-align: center;
+  margin-top: 15px;
+  padding: 10px;
+  font-size: 0.9rem;
+
+  .link-highlight {
+    color: var(--ion-color-primary);
+    font-weight: bold;
+    text-decoration: underline;
+  }
+}

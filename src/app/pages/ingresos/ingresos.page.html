@@ -1,0 +1,81 @@
+<ion-header class="ion-no-border">
+  <ion-toolbar>
+    <ion-buttons slot="start">
+      <ion-button (click)="irAHome()">
+        <ion-icon slot="icon-only" name="arrow-back-outline" color="dark"></ion-icon>
+      </ion-button>
+    </ion-buttons>
+    <ion-title>Configurar Presupuesto</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true" class="ingresos-content">
+  <div class="main-container">
+    
+    <div class="info-intro">
+      <div class="icon-circle">
+        <ion-icon name="wallet-outline"></ion-icon>
+      </div>
+      <h2>Planifica tu mes</h2>
+      <p>Ajusta tus ingresos y define cuánto quieres ahorrar para mantener tus finanzas saludables.</p>
+    </div>
+
+    <div class="setup-card">
+      <div class="card-section">
+        <div class="label-row">
+          <ion-icon name="cash-outline" color="success"></ion-icon>
+          <ion-label>Ingreso Principal</ion-label>
+        </div>
+        <div class="input-modern">
+          <span class="prefix">$</span>
+          <ion-input type="number" placeholder="Ej: 800" [(ngModel)]="ingreso"></ion-input>
+        </div>
+      </div>
+
+      <div class="card-section">
+        <div class="label-row">
+          <ion-icon name="wallet-outline" color="primary"></ion-icon>
+          <ion-label>Otros Ingresos (Extra)</ion-label>
+        </div>
+        <div class="input-modern">
+          <span class="prefix">$</span>
+          <ion-input type="number" placeholder="Ej: 50" [(ngModel)]="otros"></ion-input>
+        </div>
+      </div>
+
+      <div class="card-section highlight">
+        <div class="label-row">
+          <ion-icon name="star-outline" color="warning"></ion-icon>
+          <ion-label>Meta de Ahorro Mensual</ion-label>
+        </div>
+        <div class="input-modern">
+          <span class="prefix">$</span>
+          <ion-input type="number" placeholder="¿Cuánto quieres guardar?" [(ngModel)]="meta"></ion-input>
+        </div>
+      </div>
+    </div>
+
+    <ion-button expand="block" class="btn-save" (click)="guardarConfiguracion()">
+      <ion-icon slot="start" name="save-outline"></ion-icon>
+      Guardar Cambios
+    </ion-button>
+
+  </div>
+</ion-content>
+
+<ion-footer>
+  <ion-tab-bar slot="bottom">
+    <ion-tab-button (click)="irAReportes()">
+      <ion-icon name="document-text-outline"></ion-icon>
+      <ion-label>Reportes</ion-label>
+    </ion-tab-button>
+    <ion-tab-button (click)="irAHome()">
+      <ion-icon name="home"></ion-icon>
+      <ion-label>Home</ion-label>
+    </ion-tab-button>
+    <ion-tab-button selected="true">
+      <ion-icon name="settings-outline"></ion-icon>
+      <ion-label>Config.</ion-label>
+    </ion-tab-button>
+  </ion-tab-bar>
+</ion-footer>

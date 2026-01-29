@@ -1,0 +1,53 @@
+<ion-header class="ion-no-border">
+  <ion-toolbar>
+    <div class="header-container">
+      <div class="user-info">
+        <h2>{{ saludoPersonalizado }}</h2>
+        <p>Tu ahorro hoy es tu libertad mañana.</p>
+      </div>
+      <ion-buttons slot="end">
+        <ion-button (click)="irAPerfil()" class="profile-btn">
+          <ion-icon name="person-circle-outline"></ion-icon>
+        </ion-button>
+      </ion-buttons>
+    </div>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding">
+  <div class="main-container">
+    
+    <div class="menu-grid">
+      <ion-card (click)="irAGastos()" class="btn-menu">
+        <ion-card-content>
+          <div class="icon-wrapper bg-blue">
+            <ion-icon name="cash-outline" color="primary"></ion-icon>
+          </div>
+          <h3>Gastos del Mes</h3>
+        </ion-card-content>
+      </ion-card>
+
+      <ion-card (click)="irAReportes()" class="btn-menu">
+        <ion-card-content>
+          <div class="icon-wrapper bg-red">
+            <ion-icon name="pie-chart-outline" color="danger"></ion-icon>
+          </div>
+          <h3>Análisis de Gastos</h3>
+        </ion-card-content>
+      </ion-card>
+    </div>
+
+    <ion-card class="status-card">
+      <ion-card-content>
+        <div class="status-header">
+          <ion-label>Saldo Disponible</ion-label>
+          <div class="status-badge">ACTUALIZADO</div>
+        </div>
+        <h1 [style.color]="totalAhorro >= 0 ? '#2dd36f' : '#eb445a'">
+          ${{ totalAhorro | number:'1.2-2' }}
+        </h1>
+      </ion-card-content>
+    </ion-card>
+
+  </div>
+</ion-content>
