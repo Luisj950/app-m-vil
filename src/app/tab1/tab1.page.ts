@@ -7,7 +7,7 @@ import {
   IonButton, IonIcon, IonText, LoadingController, AlertController 
 } from '@ionic/angular/standalone';
 import { addIcons } from 'ionicons'; 
-import { mailOutline, lockClosedOutline, logoGoogle } from 'ionicons/icons';
+import { mailOutline, lockClosedOutline, logoGoogle, wallet } from 'ionicons/icons';
 import { AuthService } from '../services/auth';
 
 @Component({
@@ -31,7 +31,7 @@ export class Tab1Page {
 
   constructor() {
     // Registramos los iconos necesarios
-    addIcons({ mailOutline, lockClosedOutline, logoGoogle });
+    addIcons({wallet,mailOutline,lockClosedOutline,logoGoogle});
   }
 
   async ingresar() {

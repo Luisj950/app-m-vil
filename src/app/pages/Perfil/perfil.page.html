@@ -2,7 +2,7 @@
   <ion-toolbar>
     <ion-buttons slot="start">
       <ion-button (click)="irAHome()">
-        <ion-icon slot="icon-only" name="arrow-back-outline" color="dark"></ion-icon>
+        <ion-icon slot="icon-only" name="arrow-back-outline"></ion-icon>
       </ion-button>
     </ion-buttons>
     <ion-title>Resumen de Perfil</ion-title>
@@ -12,10 +12,10 @@
 <ion-content class="ion-padding content-perfil">
   <div class="profile-card ion-text-center">
     <ion-avatar class="avatar-large">
-      <img src="https://ionicframework.com/docs/img/demos/avatar.svg" />
+      <img src="https://ionicframework.com/docs/img/demos/avatar.svg" alt="Avatar" />
     </ion-avatar>
     <h2>{{ usuario.nombre }} {{ usuario.apellido }}</h2>
-    <p>{{ usuario.sexo }} • {{ usuario.edad }}</p>
+    <p>{{ usuario.sexo }} • {{ usuario.edad }} años</p>
   </div>
 
   <div class="alert-container shadow-fintech" [ngClass]="estadoFinanciero.clase">
@@ -30,7 +30,9 @@
 
   <ion-list lines="none" class="info-list">
     <div class="data-card">
-      <ion-icon name="wallet-outline" color="success"></ion-icon>
+      <div class="icon-circle bg-success-light">
+        <ion-icon name="wallet-outline" color="success"></ion-icon>
+      </div>
       <div class="data-text">
         <p>Sueldo e Ingresos</p>
         <span>$ {{ (config.ingreso + config.otros) | number:'1.2-2' }}</span>
@@ -38,7 +40,9 @@
     </div>
 
     <div class="data-card">
-      <ion-icon name="star-outline" color="warning"></ion-icon>
+      <div class="icon-circle bg-warning-light">
+        <ion-icon name="star-outline" color="warning"></ion-icon>
+      </div>
       <div class="data-text">
         <p>Meta de Ahorro</p>
         <span>$ {{ config.meta | number:'1.2-2' }}</span>

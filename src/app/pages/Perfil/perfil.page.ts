@@ -7,7 +7,7 @@ import {
   IonIcon, IonTitle, IonAvatar, IonList 
 } from '@ionic/angular/standalone';
 import { addIcons } from 'ionicons';
-import { personOutline, walletOutline, starOutline, alertCircleOutline, logOutOutline, arrowBackOutline, checkmarkCircleOutline } from 'ionicons/icons';
+import { personOutline, walletOutline, starOutline, alertCircleOutline, logOutOutline, arrowBackOutline, checkmarkCircleOutline, personCircleOutline, cashOutline, pieChartOutline } from 'ionicons/icons';
 
 @Component({
   selector: 'app-perfil',
@@ -24,7 +24,7 @@ export class PerfilPage implements OnInit {
   totalGastos: number = 0;
 
   constructor() {
-    addIcons({ personOutline, walletOutline, starOutline, alertCircleOutline, logOutOutline, arrowBackOutline, checkmarkCircleOutline });
+    addIcons({personCircleOutline,cashOutline,pieChartOutline,personOutline,walletOutline,starOutline,alertCircleOutline,logOutOutline,arrowBackOutline,checkmarkCircleOutline});
   }
 
   ngOnInit() {}
